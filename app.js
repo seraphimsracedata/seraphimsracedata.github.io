@@ -22,8 +22,8 @@ const UI = {
   pj_sub: 'Jede Karte führt zu einem Projekt mit Details und Fotos.', pj_view: 'Projekt ansehen', pj_back: 'Alle Projekte', pj_prev: 'Vorheriges Projekt', pj_next: 'Nächstes Projekt', car_prev: 'Vorherige Karte', car_next: 'Nächste Karte',
   copy: 'Adresse kopieren', copied: 'Kopiert!', copy_fail: 'Bitte markieren und kopieren',
   f_title: 'Nachricht schreiben', f_name: 'Name', f_mail: 'E-Mail', f_msg: 'Nachricht', f_note: 'Ihre Angaben verwende ich nur, um Ihre Nachricht zu beantworten. Mehr dazu in der {Datenschutzerklärung}.',
-  f_send: 'Nachricht senden', f_fill: 'Bitte füllen Sie Name, eine gültige E-Mail-Adresse und Ihre Nachricht aus.', f_nokey: 'Das Formular ist noch nicht freigeschaltet. Bitte schreiben Sie direkt an {mail}.',
-  f_sending: 'Wird gesendet …', f_ok: 'Danke! Ihre Nachricht ist angekommen. Ich melde mich so bald wie möglich.', f_err: 'Das hat leider nicht geklappt. Bitte schreiben Sie direkt an {mail}.',
+  f_send: 'Nachricht senden', f_fill: 'Bitte füllen Sie Name, eine gültige E-Mail-Adresse und Ihre Nachricht aus.', f_nokey: 'Das Kontaktformular ist noch nicht aktiv. Bitte versuchen Sie es in Kürze noch einmal.',
+  f_sending: 'Wird gesendet …', f_ok: 'Danke! Ihre Nachricht ist angekommen. Ich melde mich so bald wie möglich.', f_err: 'Das hat leider nicht geklappt. Bitte versuchen Sie es später noch einmal.',
   time_suffix: ' Uhr', top: 'Nach oben ↑', legal: 'Impressum', privacy: 'Datenschutz', photo_alt: 'Porträt von Hattie Seraphim Schwarz',
   ps_label: 'So lief das Projekt', result: 'Das *Ergebnis*', docs_h: 'Dokumentation', docs_t: 'Zu diesem Projekt gibt es eine ausführliche Dokumentation. Ich schicke sie Ihnen gern auf Anfrage.', docs_btn: 'Dokumentation anfragen', docs_msg: 'Guten Tag Frau Schwarz, ich interessiere mich für die Dokumentation zum Projekt „{p}“.' },
  en: { view: 'View', nav_about: 'About me', nav_skills: 'Skills', nav_career: 'Career', nav_projects: 'Projects', nav_contact: 'Contact', menu: 'Menu', close: 'Close', lang: 'Choose language',
@@ -33,8 +33,8 @@ const UI = {
   pj_sub: 'Each card leads to a project with details and photos.', pj_view: 'View project', pj_back: 'All projects', pj_prev: 'Previous project', pj_next: 'Next project', car_prev: 'Previous card', car_next: 'Next card',
   copy: 'Copy address', copied: 'Copied!', copy_fail: 'Please select and copy',
   f_title: 'Write a message', f_name: 'Name', f_mail: 'Email', f_msg: 'Message', f_note: 'I only use your details to reply to your message. More in the {privacy policy} (in German).',
-  f_send: 'Send message', f_fill: 'Please enter your name, a valid email address and your message.', f_nokey: 'The form is not active yet. Please write directly to {mail}.',
-  f_sending: 'Sending …', f_ok: 'Thank you! Your message has arrived. I will get back to you as soon as possible.', f_err: "Sorry, that didn't work. Please write directly to {mail}.",
+  f_send: 'Send message', f_fill: 'Please enter your name, a valid email address and your message.', f_nokey: 'The contact form is not active yet. Please try again shortly.',
+  f_sending: 'Sending …', f_ok: 'Thank you! Your message has arrived. I will get back to you as soon as possible.', f_err: "Sorry, that didn't work. Please try again later.",
   time_suffix: '', top: 'Back to top ↑', legal: 'Legal notice', privacy: 'Privacy policy', photo_alt: 'Portrait of Hattie Seraphim Schwarz',
   ps_label: 'How the project went', result: 'The *result*', docs_h: 'Documentation', docs_t: 'There is detailed documentation for this project. I am happy to send it to you on request.', docs_btn: 'Request documentation', docs_msg: 'Hello Ms Schwarz, I am interested in the documentation for the project “{p}”.' },
  nl: { view: 'Bekijken', nav_about: 'Over mij', nav_skills: 'Vaardigheden', nav_career: 'Loopbaan', nav_projects: 'Projecten', nav_contact: 'Contact', menu: 'Menu', close: 'Sluiten', lang: 'Taal kiezen',
@@ -44,8 +44,8 @@ const UI = {
   pj_sub: "Elke kaart leidt naar een project met details en foto's.", pj_view: 'Project bekijken', pj_back: 'Alle projecten', pj_prev: 'Vorig project', pj_next: 'Volgend project', car_prev: 'Vorige kaart', car_next: 'Volgende kaart',
   copy: 'Adres kopiëren', copied: 'Gekopieerd!', copy_fail: 'Selecteer en kopieer het adres',
   f_title: 'Bericht schrijven', f_name: 'Naam', f_mail: 'E-mail', f_msg: 'Bericht', f_note: 'Ik gebruik uw gegevens alleen om uw bericht te beantwoorden. Meer hierover in de {privacyverklaring} (in het Duits).',
-  f_send: 'Bericht versturen', f_fill: 'Vul uw naam, een geldig e-mailadres en uw bericht in.', f_nokey: 'Het formulier is nog niet actief. Schrijf mij rechtstreeks via {mail}.',
-  f_sending: 'Wordt verzonden …', f_ok: 'Bedankt! Uw bericht is aangekomen. Ik neem zo snel mogelijk contact met u op.', f_err: 'Dat is helaas niet gelukt. Schrijf mij rechtstreeks via {mail}.',
+  f_send: 'Bericht versturen', f_fill: 'Vul uw naam, een geldig e-mailadres en uw bericht in.', f_nokey: 'Het contactformulier is nog niet actief. Probeer het straks opnieuw.',
+  f_sending: 'Wordt verzonden …', f_ok: 'Bedankt! Uw bericht is aangekomen. Ik neem zo snel mogelijk contact met u op.', f_err: 'Dat is helaas niet gelukt. Probeer het later opnieuw.',
   time_suffix: ' uur', top: 'Naar boven ↑', legal: 'Colofon', privacy: 'Privacy', photo_alt: 'Portret van Hattie Seraphim Schwarz',
   ps_label: 'Zo verliep het project', result: 'Het *resultaat*', docs_h: 'Documentatie', docs_t: 'Bij dit project hoort uitgebreide documentatie. Op aanvraag stuur ik die u graag toe.', docs_btn: 'Documentatie aanvragen', docs_msg: 'Goedendag mevrouw Schwarz, ik ben geïnteresseerd in de documentatie van het project ‘{p}’.' },
  it: { view: 'Vedi', nav_about: 'Chi sono', nav_skills: 'Competenze', nav_career: 'Percorso', nav_projects: 'Progetti', nav_contact: 'Contatti', menu: 'Menu', close: 'Chiudi', lang: 'Scegli la lingua',
@@ -55,8 +55,8 @@ const UI = {
   pj_sub: 'Ogni scheda porta a un progetto con dettagli e foto.', pj_view: 'Vedi il progetto', pj_back: 'Tutti i progetti', pj_prev: 'Progetto precedente', pj_next: 'Progetto successivo', car_prev: 'Scheda precedente', car_next: 'Scheda successiva',
   copy: 'Copia indirizzo', copied: 'Copiato!', copy_fail: "Seleziona e copia l'indirizzo",
   f_title: 'Scrivimi', f_name: 'Nome', f_mail: 'E-mail', f_msg: 'Messaggio', f_note: "Uso i Suoi dati solo per rispondere al Suo messaggio. Maggiori informazioni nell'{informativa sulla privacy} (in tedesco).",
-  f_send: 'Invia messaggio', f_fill: 'Inserisca il Suo nome, un indirizzo e-mail valido e il messaggio.', f_nokey: 'Il modulo non è ancora attivo. Mi scriva direttamente a {mail}.',
-  f_sending: 'Invio in corso …', f_ok: 'Grazie! Il Suo messaggio è arrivato. Le risponderò il prima possibile.', f_err: 'Purtroppo non ha funzionato. Mi scriva direttamente a {mail}.',
+  f_send: 'Invia messaggio', f_fill: 'Inserisca il Suo nome, un indirizzo e-mail valido e il messaggio.', f_nokey: 'Il modulo di contatto non è ancora attivo. Riprovi tra poco.',
+  f_sending: 'Invio in corso …', f_ok: 'Grazie! Il Suo messaggio è arrivato. Le risponderò il prima possibile.', f_err: 'Purtroppo non ha funzionato. Riprovi più tardi.',
   time_suffix: '', top: 'Torna su ↑', legal: 'Note legali', privacy: 'Privacy', photo_alt: 'Ritratto di Hattie Seraphim Schwarz',
   ps_label: "Com'è andato il progetto", result: 'Il *risultato*', docs_h: 'Documentazione', docs_t: 'Per questo progetto esiste una documentazione dettagliata. Gliela invio volentieri su richiesta.', docs_btn: 'Richiedi la documentazione', docs_msg: 'Buongiorno signora Schwarz, sono interessato/a alla documentazione del progetto «{p}».' },
  fr: { view: 'Voir', nav_about: 'À propos', nav_skills: 'Compétences', nav_career: 'Parcours', nav_projects: 'Projets', nav_contact: 'Contact', menu: 'Menu', close: 'Fermer', lang: 'Choisir la langue',
@@ -66,8 +66,8 @@ const UI = {
   pj_sub: 'Chaque carte mène à un projet avec détails et photos.', pj_view: 'Voir le projet', pj_back: 'Tous les projets', pj_prev: 'Projet précédent', pj_next: 'Projet suivant', car_prev: 'Carte précédente', car_next: 'Carte suivante',
   copy: "Copier l'adresse", copied: 'Copié !', copy_fail: 'Veuillez sélectionner et copier',
   f_title: 'Écrire un message', f_name: 'Nom', f_mail: 'E-mail', f_msg: 'Message', f_note: "J'utilise vos données uniquement pour répondre à votre message. Plus d'informations dans la {politique de confidentialité} (en allemand).",
-  f_send: 'Envoyer le message', f_fill: 'Veuillez indiquer votre nom, une adresse e-mail valide et votre message.', f_nokey: "Le formulaire n'est pas encore activé. Écrivez-moi directement à {mail}.",
-  f_sending: 'Envoi en cours …', f_ok: 'Merci ! Votre message est bien arrivé. Je vous répondrai dès que possible.', f_err: "Malheureusement, cela n'a pas fonctionné. Écrivez-moi directement à {mail}.",
+  f_send: 'Envoyer le message', f_fill: 'Veuillez indiquer votre nom, une adresse e-mail valide et votre message.', f_nokey: "Le formulaire de contact n'est pas encore actif. Veuillez réessayer dans un instant.",
+  f_sending: 'Envoi en cours …', f_ok: 'Merci ! Votre message est bien arrivé. Je vous répondrai dès que possible.', f_err: "Malheureusement, cela n'a pas fonctionné. Veuillez réessayer plus tard.",
   time_suffix: '', top: 'Haut de page ↑', legal: 'Mentions légales', privacy: 'Confidentialité', photo_alt: 'Portrait de Hattie Seraphim Schwarz',
   ps_label: 'Le déroulement du projet', result: 'Le *résultat*', docs_h: 'Documentation', docs_t: "Ce projet dispose d'une documentation détaillée. Je vous l'envoie volontiers sur demande.", docs_btn: 'Demander la documentation', docs_msg: 'Bonjour Madame Schwarz, je suis intéressé(e) par la documentation du projet «\u00a0{p}\u00a0».' },
  es: { view: 'Ver', nav_about: 'Sobre mí', nav_skills: 'Habilidades', nav_career: 'Trayectoria', nav_projects: 'Proyectos', nav_contact: 'Contacto', menu: 'Menú', close: 'Cerrar', lang: 'Elegir idioma',
@@ -77,8 +77,8 @@ const UI = {
   pj_sub: 'Cada tarjeta lleva a un proyecto con detalles y fotos.', pj_view: 'Ver proyecto', pj_back: 'Todos los proyectos', pj_prev: 'Proyecto anterior', pj_next: 'Proyecto siguiente', car_prev: 'Tarjeta anterior', car_next: 'Tarjeta siguiente',
   copy: 'Copiar dirección', copied: '¡Copiado!', copy_fail: 'Seleccione y copie la dirección',
   f_title: 'Escribir un mensaje', f_name: 'Nombre', f_mail: 'Correo electrónico', f_msg: 'Mensaje', f_note: 'Solo utilizo sus datos para responder a su mensaje. Más información en la {política de privacidad} (en alemán).',
-  f_send: 'Enviar mensaje', f_fill: 'Indique su nombre, un correo electrónico válido y su mensaje.', f_nokey: 'El formulario aún no está activo. Escríbame directamente a {mail}.',
-  f_sending: 'Enviando …', f_ok: '¡Gracias! Su mensaje ha llegado. Le responderé lo antes posible.', f_err: 'Lo sentimos, no ha funcionado. Escríbame directamente a {mail}.',
+  f_send: 'Enviar mensaje', f_fill: 'Indique su nombre, un correo electrónico válido y su mensaje.', f_nokey: 'El formulario de contacto aún no está activo. Vuelva a intentarlo en breve.',
+  f_sending: 'Enviando …', f_ok: '¡Gracias! Su mensaje ha llegado. Le responderé lo antes posible.', f_err: 'Lo sentimos, no ha funcionado. Vuelva a intentarlo más tarde.',
   time_suffix: '', top: 'Volver arriba ↑', legal: 'Aviso legal', privacy: 'Privacidad', photo_alt: 'Retrato de Hattie Seraphim Schwarz',
   ps_label: 'Así fue el proyecto', result: 'El *resultado*', docs_h: 'Documentación', docs_t: 'Este proyecto cuenta con una documentación detallada. Se la envío con gusto si me la solicita.', docs_btn: 'Solicitar documentación', docs_msg: 'Buenos días, Sra. Schwarz: me interesa la documentación del proyecto «{p}».' }
 };
@@ -183,7 +183,6 @@ function render() {
 
   const c = D.contact || {};
   setText('contact-lead', tv(c.lead));
-  const m = $('#mail'); m.textContent = c.email || ''; m.href = 'mailto:' + (c.email || '');
 
   initFill(); initReveal(); collectParallax(); cvLayout(); fanLayout();
   if (openId) renderDetail(openId);
@@ -529,25 +528,16 @@ const loop = () => {
   requestAnimationFrame(loop);
 };
 
-/* ---------- E-Mail kopieren ---------- */
-const cp = $('#copy');
-cp.addEventListener('click', async () => {
-  try { await navigator.clipboard.writeText((D.contact || {}).email || $('#mail').textContent.trim()); cp.textContent = u('copied'); }
-  catch (err) { cp.textContent = u('copy_fail'); }
-  setTimeout(() => { cp.textContent = u('copy'); }, 2200);
-});
-
 /* ---------- Kontaktformular (Weiterleitung per Web3Forms) ---------- */
 const form = $('#form'), fst = $('#f-status'), fsend = $('#f-send');
 const say = (t, cls) => { fst.textContent = t; fst.className = 'msg' + (cls ? ' ' + cls : ''); };
 form.addEventListener('submit', async e => {
   e.preventDefault();
-  const mail = (D.contact || {}).email || '';
   const d = Object.fromEntries(new FormData(form));
   if (d.botcheck) return;
   if (!String(d.name || '').trim() || !String(d.message || '').trim() || !String(d.email || '').trim() || !$('#f-mail').checkValidity()) { say(u('f_fill'), 'err'); return; }
   const key = (D.contact || {}).formKey;
-  if (!key) { say(u('f_nokey').replace('{mail}', mail), 'err'); return; }
+  if (!key) { say(u('f_nokey'), 'err'); return; }
   fsend.disabled = true; say(u('f_sending'));
   try {
     const r = await fetch('https://api.web3forms.com/submit', {
@@ -557,7 +547,7 @@ form.addEventListener('submit', async e => {
     const j = await r.json().catch(() => ({}));
     if (!r.ok || !j.success) throw new Error(j.message || 'HTTP ' + r.status);
     form.reset(); say(u('f_ok'), 'ok');
-  } catch (err) { say(u('f_err').replace('{mail}', mail), 'err'); }
+  } catch (err) { say(u('f_err'), 'err'); }
   fsend.disabled = false;
 });
 

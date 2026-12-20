@@ -577,7 +577,6 @@ function renderTab() {
     const c = D.contact = D.contact || {};
     add(sec('Kontakt'),
       field('Einleitung', c, 'lead', { tr: true, area: true, rows: 3 }),
-      field('E-Mail-Adresse', c, 'email'),
       sec('Kontaktformular'),
       field('Web3Forms-Schlüssel', c, 'formKey', { hint: 'Kostenlos auf <a href="https://web3forms.com" target="_blank" rel="noopener">web3forms.com</a>: deine E-Mail-Adresse eingeben, den Schlüssel aus der Bestätigungsmail hier einfügen. Nachrichten aus dem Formular kommen dann an diese Adresse.' }));
   }
