@@ -346,6 +346,7 @@ h1 em,h2 em{font:400 1.06em/.8 var(--serif);font-style:normal;letter-spacing:-.0
 .contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(36px,6vw,96px);align-items:start;margin-top:clamp(28px,4vw,56px)}
 .foot .lead{font-size:clamp(18px,1.8vw,22px);color:#d6d8cc}
 .mail{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.c-pill{margin-top:24px}
 .mail .btn{min-height:56px;padding-inline:24px;font-size:clamp(15px,1.6vw,19px);overflow-wrap:anywhere}
 .pages{display:grid;gap:2px;margin:clamp(32px,4vw,48px) 0 0;padding:0;list-style:none}
 .pages a{font:900 clamp(26px,2.6vw,36px)/1.1 var(--disp);font-stretch:62%;text-transform:uppercase;text-decoration:none;transition:color .25s}

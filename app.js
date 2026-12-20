@@ -25,7 +25,7 @@ const UI = {
   f_send: 'Nachricht senden', f_fill: 'Bitte füllen Sie Name, eine gültige E-Mail-Adresse und Ihre Nachricht aus.', f_nokey: 'Das Kontaktformular ist noch nicht aktiv. Bitte versuchen Sie es in Kürze noch einmal.',
   f_sending: 'Wird gesendet …', f_ok: 'Danke! Ihre Nachricht ist angekommen. Ich melde mich so bald wie möglich.', f_err: 'Das hat leider nicht geklappt. Bitte versuchen Sie es später noch einmal.',
   time_suffix: ' Uhr', top: 'Nach oben ↑', legal: 'Impressum', privacy: 'Datenschutz', photo_alt: 'Porträt von Hattie Seraphim Schwarz',
-  ps_label: 'So lief das Projekt', result: 'Das *Ergebnis*', docs_h: 'Dokumentation', docs_t: 'Zu diesem Projekt gibt es eine ausführliche Dokumentation. Ich schicke sie Ihnen gern auf Anfrage.', docs_btn: 'Dokumentation anfragen', docs_msg: 'Guten Tag Frau Schwarz, ich interessiere mich für die Dokumentation zum Projekt „{p}“.' },
+  ps_label: 'So lief das Projekt', result: 'Das *Ergebnis*', docs_h: 'Dokumentation', docs_t: 'Zu diesem Projekt gibt es eine ausführliche Dokumentation. Ich schicke sie Ihnen gern auf Anfrage.', docs_btn: 'Dokumentation anfragen', docs_msg: 'Guten Tag Frau Schwarz, ich interessiere mich für die Dokumentation zum Projekt „{p}“.', cv_req: 'Lebenslauf anfragen', cv_msg: 'Guten Tag Frau Schwarz, ich würde gern Ihren Lebenslauf erhalten.' },
  en: { view: 'View', nav_about: 'About me', nav_skills: 'Skills', nav_career: 'Career', nav_projects: 'Projects', nav_contact: 'Contact', menu: 'Menu', close: 'Close', lang: 'Choose language',
   badge: 'More about me · More about me · ', badge_aria: 'Scroll down to About me',
   h_about: 'About *me*', h_skills: 'My *skills*', h_career: 'My *career*', h_projects: 'My *projects*', h_hobbies: 'In my *free time*', h_contact: "Let's *talk.*",
@@ -36,7 +36,7 @@ const UI = {
   f_send: 'Send message', f_fill: 'Please enter your name, a valid email address and your message.', f_nokey: 'The contact form is not active yet. Please try again shortly.',
   f_sending: 'Sending …', f_ok: 'Thank you! Your message has arrived. I will get back to you as soon as possible.', f_err: "Sorry, that didn't work. Please try again later.",
   time_suffix: '', top: 'Back to top ↑', legal: 'Legal notice', privacy: 'Privacy policy', photo_alt: 'Portrait of Hattie Seraphim Schwarz',
-  ps_label: 'How the project went', result: 'The *result*', docs_h: 'Documentation', docs_t: 'There is detailed documentation for this project. I am happy to send it to you on request.', docs_btn: 'Request documentation', docs_msg: 'Hello Ms Schwarz, I am interested in the documentation for the project “{p}”.' },
+  ps_label: 'How the project went', result: 'The *result*', docs_h: 'Documentation', docs_t: 'There is detailed documentation for this project. I am happy to send it to you on request.', docs_btn: 'Request documentation', docs_msg: 'Hello Ms Schwarz, I am interested in the documentation for the project “{p}”.', cv_req: 'Request CV', cv_msg: 'Hello Ms Schwarz, I would like to receive your CV.' },
  nl: { view: 'Bekijken', nav_about: 'Over mij', nav_skills: 'Vaardigheden', nav_career: 'Loopbaan', nav_projects: 'Projecten', nav_contact: 'Contact', menu: 'Menu', close: 'Sluiten', lang: 'Taal kiezen',
   badge: 'Meer over mij · Meer over mij · ', badge_aria: 'Naar beneden naar Over mij',
   h_about: 'Over *mij*', h_skills: 'Mijn *vaardigheden*', h_career: 'Mijn *loopbaan*', h_projects: 'Mijn *projecten*', h_hobbies: 'In mijn *vrije tijd*', h_contact: 'Laten we *praten.*',
@@ -47,7 +47,7 @@ const UI = {
   f_send: 'Bericht versturen', f_fill: 'Vul uw naam, een geldig e-mailadres en uw bericht in.', f_nokey: 'Het contactformulier is nog niet actief. Probeer het straks opnieuw.',
   f_sending: 'Wordt verzonden …', f_ok: 'Bedankt! Uw bericht is aangekomen. Ik neem zo snel mogelijk contact met u op.', f_err: 'Dat is helaas niet gelukt. Probeer het later opnieuw.',
   time_suffix: ' uur', top: 'Naar boven ↑', legal: 'Colofon', privacy: 'Privacy', photo_alt: 'Portret van Hattie Seraphim Schwarz',
-  ps_label: 'Zo verliep het project', result: 'Het *resultaat*', docs_h: 'Documentatie', docs_t: 'Bij dit project hoort uitgebreide documentatie. Op aanvraag stuur ik die u graag toe.', docs_btn: 'Documentatie aanvragen', docs_msg: 'Goedendag mevrouw Schwarz, ik ben geïnteresseerd in de documentatie van het project ‘{p}’.' },
+  ps_label: 'Zo verliep het project', result: 'Het *resultaat*', docs_h: 'Documentatie', docs_t: 'Bij dit project hoort uitgebreide documentatie. Op aanvraag stuur ik die u graag toe.', docs_btn: 'Documentatie aanvragen', docs_msg: 'Goedendag mevrouw Schwarz, ik ben geïnteresseerd in de documentatie van het project ‘{p}’.', cv_req: 'Cv aanvragen', cv_msg: 'Goedendag mevrouw Schwarz, ik zou graag uw cv ontvangen.' },
  it: { view: 'Vedi', nav_about: 'Chi sono', nav_skills: 'Competenze', nav_career: 'Percorso', nav_projects: 'Progetti', nav_contact: 'Contatti', menu: 'Menu', close: 'Chiudi', lang: 'Scegli la lingua',
   badge: 'Scopri di più · Scopri di più · ', badge_aria: 'Scorri fino a Chi sono',
   h_about: 'Chi *sono*', h_skills: 'Le mie *competenze*', h_career: 'Il mio *percorso*', h_projects: 'I miei *progetti*', h_hobbies: 'Nel mio *tempo libero*', h_contact: 'Restiamo *in contatto.*',
@@ -58,7 +58,7 @@ const UI = {
   f_send: 'Invia messaggio', f_fill: 'Inserisca il Suo nome, un indirizzo e-mail valido e il messaggio.', f_nokey: 'Il modulo di contatto non è ancora attivo. Riprovi tra poco.',
   f_sending: 'Invio in corso …', f_ok: 'Grazie! Il Suo messaggio è arrivato. Le risponderò il prima possibile.', f_err: 'Purtroppo non ha funzionato. Riprovi più tardi.',
   time_suffix: '', top: 'Torna su ↑', legal: 'Note legali', privacy: 'Privacy', photo_alt: 'Ritratto di Hattie Seraphim Schwarz',
-  ps_label: "Com'è andato il progetto", result: 'Il *risultato*', docs_h: 'Documentazione', docs_t: 'Per questo progetto esiste una documentazione dettagliata. Gliela invio volentieri su richiesta.', docs_btn: 'Richiedi la documentazione', docs_msg: 'Buongiorno signora Schwarz, sono interessato/a alla documentazione del progetto «{p}».' },
+  ps_label: "Com'è andato il progetto", result: 'Il *risultato*', docs_h: 'Documentazione', docs_t: 'Per questo progetto esiste una documentazione dettagliata. Gliela invio volentieri su richiesta.', docs_btn: 'Richiedi la documentazione', docs_msg: 'Buongiorno signora Schwarz, sono interessato/a alla documentazione del progetto «{p}».', cv_req: 'Richiedi il CV', cv_msg: 'Buongiorno signora Schwarz, vorrei ricevere il Suo CV.' },
  fr: { view: 'Voir', nav_about: 'À propos', nav_skills: 'Compétences', nav_career: 'Parcours', nav_projects: 'Projets', nav_contact: 'Contact', menu: 'Menu', close: 'Fermer', lang: 'Choisir la langue',
   badge: 'En savoir plus · En savoir plus · ', badge_aria: 'Descendre vers À propos',
   h_about: 'À *propos*', h_skills: 'Mes *compétences*', h_career: 'Mon *parcours*', h_projects: 'Mes *projets*', h_hobbies: 'Mon *temps libre*', h_contact: 'Parlons-*en.*',
@@ -69,7 +69,7 @@ const UI = {
   f_send: 'Envoyer le message', f_fill: 'Veuillez indiquer votre nom, une adresse e-mail valide et votre message.', f_nokey: "Le formulaire de contact n'est pas encore actif. Veuillez réessayer dans un instant.",
   f_sending: 'Envoi en cours …', f_ok: 'Merci ! Votre message est bien arrivé. Je vous répondrai dès que possible.', f_err: "Malheureusement, cela n'a pas fonctionné. Veuillez réessayer plus tard.",
   time_suffix: '', top: 'Haut de page ↑', legal: 'Mentions légales', privacy: 'Confidentialité', photo_alt: 'Portrait de Hattie Seraphim Schwarz',
-  ps_label: 'Le déroulement du projet', result: 'Le *résultat*', docs_h: 'Documentation', docs_t: "Ce projet dispose d'une documentation détaillée. Je vous l'envoie volontiers sur demande.", docs_btn: 'Demander la documentation', docs_msg: 'Bonjour Madame Schwarz, je suis intéressé(e) par la documentation du projet «\u00a0{p}\u00a0».' },
+  ps_label: 'Le déroulement du projet', result: 'Le *résultat*', docs_h: 'Documentation', docs_t: "Ce projet dispose d'une documentation détaillée. Je vous l'envoie volontiers sur demande.", docs_btn: 'Demander la documentation', docs_msg: 'Bonjour Madame Schwarz, je suis intéressé(e) par la documentation du projet «\u00a0{p}\u00a0».', cv_req: 'Demander le CV', cv_msg: 'Bonjour Madame Schwarz, je souhaiterais recevoir votre CV.' },
  es: { view: 'Ver', nav_about: 'Sobre mí', nav_skills: 'Habilidades', nav_career: 'Trayectoria', nav_projects: 'Proyectos', nav_contact: 'Contacto', menu: 'Menú', close: 'Cerrar', lang: 'Elegir idioma',
   badge: 'Más sobre mí · Más sobre mí · ', badge_aria: 'Bajar a Sobre mí',
   h_about: 'Sobre *mí*', h_skills: 'Mis *habilidades*', h_career: 'Mi *trayectoria*', h_projects: 'Mis *proyectos*', h_hobbies: 'En mi *tiempo libre*', h_contact: 'Contacte *conmigo.*',
@@ -80,7 +80,7 @@ const UI = {
   f_send: 'Enviar mensaje', f_fill: 'Indique su nombre, un correo electrónico válido y su mensaje.', f_nokey: 'El formulario de contacto aún no está activo. Vuelva a intentarlo en breve.',
   f_sending: 'Enviando …', f_ok: '¡Gracias! Su mensaje ha llegado. Le responderé lo antes posible.', f_err: 'Lo sentimos, no ha funcionado. Vuelva a intentarlo más tarde.',
   time_suffix: '', top: 'Volver arriba ↑', legal: 'Aviso legal', privacy: 'Privacidad', photo_alt: 'Retrato de Hattie Seraphim Schwarz',
-  ps_label: 'Así fue el proyecto', result: 'El *resultado*', docs_h: 'Documentación', docs_t: 'Este proyecto cuenta con una documentación detallada. Se la envío con gusto si me la solicita.', docs_btn: 'Solicitar documentación', docs_msg: 'Buenos días, Sra. Schwarz: me interesa la documentación del proyecto «{p}».' }
+  ps_label: 'Así fue el proyecto', result: 'El *resultado*', docs_h: 'Documentación', docs_t: 'Este proyecto cuenta con una documentación detallada. Se la envío con gusto si me la solicita.', docs_btn: 'Solicitar documentación', docs_msg: 'Buenos días, Sra. Schwarz: me interesa la documentación del proyecto «{p}».', cv_req: 'Solicitar CV', cv_msg: 'Buenos días, Sra. Schwarz: me gustaría recibir su CV.' }
 };
 
 let D = {};
@@ -183,6 +183,7 @@ function render() {
 
   const c = D.contact || {};
   setText('contact-lead', tv(c.lead));
+  setText('contact-status', tv((D.hero || {}).status));
 
   initFill(); initReveal(); collectParallax(); cvLayout(); fanLayout();
   if (openId) renderDetail(openId);
@@ -527,6 +528,13 @@ const loop = () => {
   }
   requestAnimationFrame(loop);
 };
+
+/* ---------- Lebenslauf anfragen: füllt das Formular vor ---------- */
+$('#cv-req').addEventListener('click', () => {
+  $('#f-msg').value = u('cv_msg');
+  $('#form').scrollIntoView({ behavior: motion ? 'smooth' : 'auto', block: 'start' });
+  $('#f-name').focus({ preventScroll: true });
+});
 
 /* ---------- Kontaktformular (Weiterleitung per Web3Forms) ---------- */
 const form = $('#form'), fst = $('#f-status'), fsend = $('#f-send');
