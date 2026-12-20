@@ -11,18 +11,17 @@
 </head>
 <body>
 <header class="top">
-  <a class="logo" href="index.html" aria-label="Zur Startseite"><b>HS</b><span>Hattie Schwarz</span></a>
-  <a class="back" href="index.html">← Zur Startseite</a>
+  <a class="logo" href="index.html" data-keep="index.html" aria-label="Hattie Schwarz"><b>HS</b><span>Hattie Schwarz</span></a>
+  <div class="langs" role="group" aria-label="Sprache · Language"><button type="button" data-sl="de" lang="de" title="Deutsch" aria-pressed="true">DE</button><button type="button" data-sl="en" lang="en" title="English" aria-pressed="false">EN</button><button type="button" data-sl="nl" lang="nl" title="Nederlands" aria-pressed="false">NL</button><button type="button" data-sl="it" lang="it" title="Italiano" aria-pressed="false">IT</button><button type="button" data-sl="fr" lang="fr" title="Français" aria-pressed="false">FR</button><button type="button" data-sl="es" lang="es" title="Español" aria-pressed="false">ES</button></div>
+  <a class="back" href="index.html" data-keep="index.html"><span data-l="de">← Zur Startseite</span><span data-l="en" hidden>← Back to home</span><span data-l="nl" hidden>← Naar de startpagina</span><span data-l="it" hidden>← Torna alla home</span><span data-l="fr" hidden>← Retour à l'accueil</span><span data-l="es" hidden>← Volver al inicio</span></a>
 </header>
 
 <main class="doc">
+<article data-l="de" lang="de">
   <h1>Daten&shy;schutz</h1>
 
   <h2>Verantwortliche</h2>
-  <address class="addr">
-    Hattie Seraphim Schwarz<br>
-    Kontakt über das <a href="index.html#kontakt">Kontaktformular</a>
-  </address>
+  <p>Hattie Seraphim Schwarz<br>Kontakt über das <a href="index.html?lang=de#kontakt" data-keep="index.html" data-hash="#kontakt">Kontaktformular</a></p>
 
   <h2>Das Wichtigste vorab</h2>
   <p>Diese Website setzt keine Cookies, nutzt keine Analyse- oder Tracking-Werkzeuge und lädt keine Inhalte von anderen Anbietern. Auch die Schriftarten liegen auf diesem Server. Nur wenn Sie das Kontaktformular abschicken, gehen Ihre Angaben an einen Weiterleitungsdienst (siehe unten).</p>
@@ -36,12 +35,12 @@
     <li>Browser und Betriebssystem</li>
     <li>die Seite, von der Sie gekommen sind</li>
   </ul>
-  <p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Mein berechtigtes Interesse ist eine sichere und zuverlässige Bereitstellung der Website. Dabei können Daten in die USA übertragen werden. GitHub stützt solche Übertragungen nach eigenen Angaben auf das EU-US Data Privacy Framework. Mehr dazu in der <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a>.</p>
+  <p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Mein berechtigtes Interesse ist eine sichere und zuverlässige Bereitstellung der Website. Dabei können Daten in die USA übertragen werden. GitHub stützt solche Übertragungen nach eigenen Angaben auf das EU-US Data Privacy Framework. Mehr dazu in der <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">Datenschutzerklärung von GitHub</a>.</p>
 
   <h2>Kontaktformular</h2>
   <p>Für das Kontaktformular nutze ich den Dienst Web3Forms, betrieben von Web3Creative mit Sitz in Indien. Wenn Sie das Formular absenden, werden Ihr Name, Ihre E-Mail-Adresse und Ihre Nachricht an Web3Forms übermittelt und mir per E-Mail zugestellt. Web3Forms verarbeitet dabei außerdem Ihre IP-Adresse, Angaben zu Ihrem Browser, den Zeitpunkt des Absendens und die Seite, von der aus Sie das Formular abgeschickt haben, um die Nachricht zuzustellen und Spam zu verhindern.</p>
   <p>Zur Spam-Abwehr können Ihre IP-Adresse und Ihre E-Mail-Adresse an die Dienste CleanTalk und Akismet (Automattic) weitergegeben werden. Web3Forms nutzt außerdem Server von Amazon Web Services, Cloudflare und Hetzner, auch außerhalb der EU. Web3Forms arbeitet für mich als Auftragsverarbeiter auf Grundlage seines Auftragsverarbeitungsvertrags. Übermittlungen in Länder außerhalb der EU, etwa nach Indien oder in die USA, stützt Web3Forms auf die Standardvertragsklauseln der EU-Kommission (Art. 46 DSGVO).</p>
-  <p>Web3Forms speichert die Nachrichten sieben Tage lang und löscht sie danach automatisch. Bis die Löschung abgeschlossen ist, können einige Tage vergehen. Mehr dazu in der <a href="https://web3forms.com/privacy">Datenschutzerklärung von Web3Forms</a>.</p>
+  <p>Web3Forms speichert die Nachrichten sieben Tage lang und löscht sie danach automatisch. Bis die Löschung abgeschlossen ist, können einige Tage vergehen. Mehr dazu in der <a href="https://web3forms.com/privacy" target="_blank" rel="noopener">Datenschutzerklärung von Web3Forms</a>.</p>
   <p>Ich nutze Ihre Angaben nur, um Ihre Anfrage zu beantworten. Geht es um ein Praktikum oder eine Stelle, ist die Rechtsgrundlage Art. 6 Abs. 1 lit. b DSGVO, sonst Art. 6 Abs. 1 lit. f DSGVO.</p>
 
   <h2>Kontakt per E-Mail</h2>
@@ -56,14 +55,254 @@
     <li>Datenübertragbarkeit (Art. 20 DSGVO)</li>
     <li>Widerspruch gegen die Verarbeitung (Art. 21 DSGVO)</li>
   </ul>
-  <p>Nutzen Sie dafür einfach das <a href="index.html#kontakt">Kontaktformular</a>. Außerdem können Sie sich bei einer Datenschutz-Aufsichtsbehörde beschweren (Art. 77 DSGVO), zum Beispiel beim Hessischen Beauftragten für Datenschutz und Informationsfreiheit.</p>
+  <p>Nutzen Sie dafür einfach das <a href="index.html?lang=de#kontakt" data-keep="index.html" data-hash="#kontakt">Kontaktformular</a>. Außerdem können Sie sich bei einer Datenschutz-Aufsichtsbehörde beschweren (Art. 77 DSGVO), zum Beispiel beim Hessischen Beauftragten für Datenschutz und Informationsfreiheit.</p>
 
   <p class="small">Stand: Dezember 2026</p>
+</article>
+<article data-l="en" lang="en" hidden>
+  <h1>Privacy policy</h1>
+  <p class="binding">This is a translation for your convenience. Only the German version is legally binding.</p>
+
+  <h2>Controller</h2>
+  <p>Hattie Seraphim Schwarz<br>Contact via the <a href="index.html?lang=en#kontakt" data-keep="index.html" data-hash="#kontakt">contact form</a></p>
+
+  <h2>Summary</h2>
+  <p>This website does not set cookies, uses no analytics or tracking tools and loads no content from other providers. The fonts are hosted on this server as well. Only when you submit the contact form is your information passed on to a forwarding service (see below).</p>
+
+  <h2>Hosting</h2>
+  <p>The website is provided via GitHub Pages, a service of GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. When you visit the site, GitHub processes technically necessary data in order to deliver it and keep it secure. This includes:</p>
+  <ul>
+    <li>your IP address</li>
+    <li>date and time of access</li>
+    <li>the page requested</li>
+    <li>browser and operating system</li>
+    <li>the page you came from</li>
+  </ul>
+  <p>The legal basis is Art. 6(1)(f) GDPR. My legitimate interest is providing the website securely and reliably. Data may be transferred to the USA in the process. According to GitHub, such transfers are based on the EU-US Data Privacy Framework. More in <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub's privacy statement</a>.</p>
+
+  <h2>Contact form</h2>
+  <p>For the contact form I use the service Web3Forms, operated by Web3Creative, based in India. When you submit the form, your name, your email address and your message are transmitted to Web3Forms and delivered to me by email. Web3Forms also processes your IP address, information about your browser, the time of submission and the page from which you sent the form, in order to deliver the message and prevent spam.</p>
+  <p>To fight spam, your IP address and email address may be passed on to the services CleanTalk and Akismet (Automattic). Web3Forms also uses servers from Amazon Web Services, Cloudflare and Hetzner, including outside the EU. Web3Forms acts as my processor on the basis of its data processing agreement. Web3Forms bases transfers to countries outside the EU, such as India or the USA, on the European Commission's Standard Contractual Clauses (Art. 46 GDPR).</p>
+  <p>Web3Forms stores the messages for seven days and then deletes them automatically. It may take a few days until deletion is complete. More in <a href="https://web3forms.com/privacy" target="_blank" rel="noopener">Web3Forms' privacy policy</a>.</p>
+  <p>I only use your information to answer your enquiry. If it concerns an internship or a job, the legal basis is Art. 6(1)(b) GDPR, otherwise Art. 6(1)(f) GDPR.</p>
+
+  <h2>Contact by email</h2>
+  <p>If you write to me by email, I process your information to answer your enquiry. If it concerns an internship or a job, the legal basis is Art. 6(1)(b) GDPR, otherwise Art. 6(1)(f) GDPR. I delete your message as soon as it is no longer needed and no statutory retention obligations apply.</p>
+
+  <h2>Your rights</h2>
+  <p>You have the right to:</p>
+  <ul>
+    <li>access to your stored data (Art. 15 GDPR)</li>
+    <li>rectification (Art. 16 GDPR) and erasure (Art. 17 GDPR)</li>
+    <li>restriction of processing (Art. 18 GDPR)</li>
+    <li>data portability (Art. 20 GDPR)</li>
+    <li>objection to processing (Art. 21 GDPR)</li>
+  </ul>
+  <p>Simply use the <a href="index.html?lang=en#kontakt" data-keep="index.html" data-hash="#kontakt">contact form</a> for this. You can also lodge a complaint with a data protection supervisory authority (Art. 77 GDPR), for example the Hessian Commissioner for Data Protection and Freedom of Information (Hessischer Beauftragter für Datenschutz und Informationsfreiheit).</p>
+
+  <p class="small">Last updated: December 2026</p>
+</article>
+<article data-l="nl" lang="nl" hidden>
+  <h1>Privacy&shy;verklaring</h1>
+  <p class="binding">Dit is een vertaling voor uw gemak. Alleen de Duitse versie is juridisch bindend.</p>
+
+  <h2>Verwerkingsverantwoordelijke</h2>
+  <p>Hattie Seraphim Schwarz<br>Contact via het <a href="index.html?lang=nl#kontakt" data-keep="index.html" data-hash="#kontakt">contactformulier</a></p>
+
+  <h2>Het belangrijkste vooraf</h2>
+  <p>Deze website plaatst geen cookies, gebruikt geen analyse- of trackingtools en laadt geen inhoud van andere aanbieders. Ook de lettertypen staan op deze server. Alleen wanneer u het contactformulier verstuurt, gaan uw gegevens naar een doorstuurdienst (zie hieronder).</p>
+
+  <h2>Hosting</h2>
+  <p>De website wordt aangeboden via GitHub Pages, een dienst van GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, VS. Wanneer u de site bezoekt, verwerkt GitHub technisch noodzakelijke gegevens om de site te leveren en te beveiligen. Daartoe behoren:</p>
+  <ul>
+    <li>uw IP-adres</li>
+    <li>datum en tijd van het bezoek</li>
+    <li>de opgevraagde pagina</li>
+    <li>browser en besturingssysteem</li>
+    <li>de pagina waar u vandaan kwam</li>
+  </ul>
+  <p>De rechtsgrond is art. 6, lid 1, onder f AVG. Mijn gerechtvaardigd belang is een veilige en betrouwbare beschikbaarheid van de website. Daarbij kunnen gegevens naar de VS worden doorgegeven. Volgens GitHub gebeurt dat op basis van het EU-US Data Privacy Framework. Meer hierover in de <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">privacyverklaring van GitHub</a>.</p>
+
+  <h2>Contactformulier</h2>
+  <p>Voor het contactformulier gebruik ik de dienst Web3Forms, beheerd door Web3Creative, gevestigd in India. Wanneer u het formulier verstuurt, worden uw naam, uw e-mailadres en uw bericht naar Web3Forms verzonden en per e-mail aan mij bezorgd. Web3Forms verwerkt daarbij ook uw IP-adres, gegevens over uw browser, het tijdstip van verzending en de pagina vanwaar u het formulier hebt verstuurd, om het bericht te bezorgen en spam te voorkomen.</p>
+  <p>Ter bestrijding van spam kunnen uw IP-adres en e-mailadres worden doorgegeven aan de diensten CleanTalk en Akismet (Automattic). Web3Forms gebruikt daarnaast servers van Amazon Web Services, Cloudflare en Hetzner, ook buiten de EU. Web3Forms treedt voor mij op als verwerker op basis van zijn verwerkersovereenkomst. Doorgiften naar landen buiten de EU, zoals India of de VS, baseert Web3Forms op de modelcontractbepalingen van de Europese Commissie (art. 46 AVG).</p>
+  <p>Web3Forms bewaart de berichten zeven dagen en verwijdert ze daarna automatisch. Het kan enkele dagen duren voordat de verwijdering is afgerond. Meer hierover in de <a href="https://web3forms.com/privacy" target="_blank" rel="noopener">privacyverklaring van Web3Forms</a>.</p>
+  <p>Ik gebruik uw gegevens alleen om uw vraag te beantwoorden. Gaat het om een stage of een baan, dan is de rechtsgrond art. 6, lid 1, onder b AVG, anders art. 6, lid 1, onder f AVG.</p>
+
+  <h2>Contact per e-mail</h2>
+  <p>Als u mij een e-mail stuurt, verwerk ik uw gegevens om uw vraag te beantwoorden. Gaat het om een stage of een baan, dan is de rechtsgrond art. 6, lid 1, onder b AVG, anders art. 6, lid 1, onder f AVG. Ik verwijder uw bericht zodra het niet meer nodig is en er geen wettelijke bewaarplichten gelden.</p>
+
+  <h2>Uw rechten</h2>
+  <p>U hebt het recht op:</p>
+  <ul>
+    <li>inzage in uw opgeslagen gegevens (art. 15 AVG)</li>
+    <li>rectificatie (art. 16 AVG) en wissing (art. 17 AVG)</li>
+    <li>beperking van de verwerking (art. 18 AVG)</li>
+    <li>overdraagbaarheid van gegevens (art. 20 AVG)</li>
+    <li>bezwaar tegen de verwerking (art. 21 AVG)</li>
+  </ul>
+  <p>Gebruik daarvoor gewoon het <a href="index.html?lang=nl#kontakt" data-keep="index.html" data-hash="#kontakt">contactformulier</a>. Daarnaast kunt u een klacht indienen bij een toezichthoudende autoriteit voor gegevensbescherming (art. 77 AVG), bijvoorbeeld bij de Hessische functionaris voor gegevensbescherming en vrijheid van informatie (Hessischer Beauftragter für Datenschutz und Informationsfreiheit).</p>
+
+  <p class="small">Laatst bijgewerkt: december 2026</p>
+</article>
+<article data-l="it" lang="it" hidden>
+  <h1>Privacy</h1>
+  <p class="binding">Questa è una traduzione per Sua comodità. È giuridicamente vincolante solo la versione tedesca.</p>
+
+  <h2>Titolare del trattamento</h2>
+  <p>Hattie Seraphim Schwarz<br>Contatto tramite il <a href="index.html?lang=it#kontakt" data-keep="index.html" data-hash="#kontakt">modulo di contatto</a></p>
+
+  <h2>In breve</h2>
+  <p>Questo sito non utilizza cookie, non impiega strumenti di analisi o tracciamento e non carica contenuti da altri fornitori. Anche i caratteri sono ospitati su questo server. Solo se invia il modulo di contatto, i Suoi dati vengono trasmessi a un servizio di inoltro (vedi sotto).</p>
+
+  <h2>Hosting</h2>
+  <p>Il sito è fornito tramite GitHub Pages, un servizio di GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Quando visita il sito, GitHub tratta i dati tecnicamente necessari per fornirlo e garantirne la sicurezza. Tra questi:</p>
+  <ul>
+    <li>il Suo indirizzo IP</li>
+    <li>data e ora dell'accesso</li>
+    <li>la pagina richiesta</li>
+    <li>browser e sistema operativo</li>
+    <li>la pagina di provenienza</li>
+  </ul>
+  <p>La base giuridica è l'art. 6, par. 1, lett. f) GDPR. Il mio legittimo interesse è fornire il sito in modo sicuro e affidabile. In questo contesto i dati possono essere trasferiti negli USA. Secondo GitHub, tali trasferimenti si basano sull'EU-US Data Privacy Framework. Maggiori informazioni nell'<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">informativa sulla privacy di GitHub</a>.</p>
+
+  <h2>Modulo di contatto</h2>
+  <p>Per il modulo di contatto utilizzo il servizio Web3Forms, gestito da Web3Creative con sede in India. Quando invia il modulo, il Suo nome, il Suo indirizzo e-mail e il Suo messaggio vengono trasmessi a Web3Forms e recapitati a me via e-mail. Web3Forms tratta inoltre il Suo indirizzo IP, informazioni sul Suo browser, l'orario dell'invio e la pagina da cui ha inviato il modulo, per recapitare il messaggio e prevenire lo spam.</p>
+  <p>Per contrastare lo spam, il Suo indirizzo IP e il Suo indirizzo e-mail possono essere trasmessi ai servizi CleanTalk e Akismet (Automattic). Web3Forms utilizza inoltre server di Amazon Web Services, Cloudflare e Hetzner, anche al di fuori dell'UE. Web3Forms agisce per me come responsabile del trattamento sulla base del proprio accordo sul trattamento dei dati. Web3Forms fonda i trasferimenti verso paesi al di fuori dell'UE, come l'India o gli USA, sulle clausole contrattuali tipo della Commissione europea (art. 46 GDPR).</p>
+  <p>Web3Forms conserva i messaggi per sette giorni e poi li cancella automaticamente. Possono essere necessari alcuni giorni prima che la cancellazione sia completata. Maggiori informazioni nell'<a href="https://web3forms.com/privacy" target="_blank" rel="noopener">informativa sulla privacy di Web3Forms</a>.</p>
+  <p>Utilizzo i Suoi dati solo per rispondere alla Sua richiesta. Se si tratta di un tirocinio o di un posto di lavoro, la base giuridica è l'art. 6, par. 1, lett. b) GDPR, altrimenti l'art. 6, par. 1, lett. f) GDPR.</p>
+
+  <h2>Contatto via e-mail</h2>
+  <p>Se mi scrive un'e-mail, tratto i Suoi dati per rispondere alla Sua richiesta. Se si tratta di un tirocinio o di un posto di lavoro, la base giuridica è l'art. 6, par. 1, lett. b) GDPR, altrimenti l'art. 6, par. 1, lett. f) GDPR. Cancello il Suo messaggio non appena non è più necessario e non sussistono obblighi legali di conservazione.</p>
+
+  <h2>I Suoi diritti</h2>
+  <p>Lei ha diritto a:</p>
+  <ul>
+    <li>accesso ai Suoi dati conservati (art. 15 GDPR)</li>
+    <li>rettifica (art. 16 GDPR) e cancellazione (art. 17 GDPR)</li>
+    <li>limitazione del trattamento (art. 18 GDPR)</li>
+    <li>portabilità dei dati (art. 20 GDPR)</li>
+    <li>opposizione al trattamento (art. 21 GDPR)</li>
+  </ul>
+  <p>Per farlo basta utilizzare il <a href="index.html?lang=it#kontakt" data-keep="index.html" data-hash="#kontakt">modulo di contatto</a>. Inoltre può presentare un reclamo a un'autorità di controllo per la protezione dei dati (art. 77 GDPR), ad esempio al Garante dell'Assia per la protezione dei dati e la libertà d'informazione (Hessischer Beauftragter für Datenschutz und Informationsfreiheit).</p>
+
+  <p class="small">Ultimo aggiornamento: dicembre 2026</p>
+</article>
+<article data-l="fr" lang="fr" hidden>
+  <h1>Confiden&shy;tialité</h1>
+  <p class="binding">Ceci est une traduction fournie à titre indicatif. Seule la version allemande fait foi.</p>
+
+  <h2>Responsable du traitement</h2>
+  <p>Hattie Seraphim Schwarz<br>Contact via le <a href="index.html?lang=fr#kontakt" data-keep="index.html" data-hash="#kontakt">formulaire de contact</a></p>
+
+  <h2>L'essentiel</h2>
+  <p>Ce site ne dépose aucun cookie, n'utilise aucun outil d'analyse ou de suivi et ne charge aucun contenu d'autres fournisseurs. Les polices sont également hébergées sur ce serveur. Ce n'est que lorsque vous envoyez le formulaire de contact que vos données sont transmises à un service de transfert (voir ci-dessous).</p>
+
+  <h2>Hébergement</h2>
+  <p>Le site est fourni via GitHub Pages, un service de GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis. Lorsque vous consultez le site, GitHub traite les données techniquement nécessaires pour le diffuser et en assurer la sécurité, notamment :</p>
+  <ul>
+    <li>votre adresse IP</li>
+    <li>la date et l'heure de la consultation</li>
+    <li>la page consultée</li>
+    <li>le navigateur et le système d'exploitation</li>
+    <li>la page d'où vous venez</li>
+  </ul>
+  <p>La base juridique est l'art. 6, par. 1, point f) du RGPD. Mon intérêt légitime est de fournir le site de manière sûre et fiable. Des données peuvent alors être transférées aux États-Unis. Selon GitHub, ces transferts reposent sur le cadre de protection des données UE-États-Unis (EU-US Data Privacy Framework). Plus d'informations dans la <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">déclaration de confidentialité de GitHub</a>.</p>
+
+  <h2>Formulaire de contact</h2>
+  <p>Pour le formulaire de contact, j'utilise le service Web3Forms, exploité par Web3Creative, dont le siège est en Inde. Lorsque vous envoyez le formulaire, votre nom, votre adresse e-mail et votre message sont transmis à Web3Forms et me sont remis par e-mail. Web3Forms traite en outre votre adresse IP, des informations sur votre navigateur, l'heure de l'envoi et la page à partir de laquelle vous avez envoyé le formulaire, afin de remettre le message et d'empêcher le spam.</p>
+  <p>Pour lutter contre le spam, votre adresse IP et votre adresse e-mail peuvent être transmises aux services CleanTalk et Akismet (Automattic). Web3Forms utilise en outre des serveurs d'Amazon Web Services, de Cloudflare et de Hetzner, y compris en dehors de l'UE. Web3Forms agit pour moi en tant que sous-traitant sur la base de son accord de traitement des données. Web3Forms fonde les transferts vers des pays hors de l'UE, comme l'Inde ou les États-Unis, sur les clauses contractuelles types de la Commission européenne (art. 46 du RGPD).</p>
+  <p>Web3Forms conserve les messages pendant sept jours, puis les supprime automatiquement. La suppression peut prendre quelques jours. Plus d'informations dans la <a href="https://web3forms.com/privacy" target="_blank" rel="noopener">politique de confidentialité de Web3Forms</a>.</p>
+  <p>J'utilise vos données uniquement pour répondre à votre demande. S'il s'agit d'un stage ou d'un emploi, la base juridique est l'art. 6, par. 1, point b) du RGPD, sinon l'art. 6, par. 1, point f) du RGPD.</p>
+
+  <h2>Contact par e-mail</h2>
+  <p>Si vous m'écrivez un e-mail, je traite vos données afin de répondre à votre demande. S'il s'agit d'un stage ou d'un emploi, la base juridique est l'art. 6, par. 1, point b) du RGPD, sinon l'art. 6, par. 1, point f) du RGPD. Je supprime votre message dès qu'il n'est plus nécessaire et qu'aucune obligation légale de conservation ne s'applique.</p>
+
+  <h2>Vos droits</h2>
+  <p>Vous disposez des droits suivants :</p>
+  <ul>
+    <li>accès à vos données enregistrées (art. 15 du RGPD)</li>
+    <li>rectification (art. 16 du RGPD) et effacement (art. 17 du RGPD)</li>
+    <li>limitation du traitement (art. 18 du RGPD)</li>
+    <li>portabilité des données (art. 20 du RGPD)</li>
+    <li>opposition au traitement (art. 21 du RGPD)</li>
+  </ul>
+  <p>Pour cela, utilisez simplement le <a href="index.html?lang=fr#kontakt" data-keep="index.html" data-hash="#kontakt">formulaire de contact</a>. Vous pouvez également introduire une réclamation auprès d'une autorité de contrôle de la protection des données (art. 77 du RGPD), par exemple le Commissaire à la protection des données et à la liberté d'information de Hesse (Hessischer Beauftragter für Datenschutz und Informationsfreiheit).</p>
+
+  <p class="small">Dernière mise à jour : décembre 2026</p>
+</article>
+<article data-l="es" lang="es" hidden>
+  <h1>Privacidad</h1>
+  <p class="binding">Esta es una traducción para su comodidad. Solo la versión alemana es jurídicamente vinculante.</p>
+
+  <h2>Responsable del tratamiento</h2>
+  <p>Hattie Seraphim Schwarz<br>Contacto a través del <a href="index.html?lang=es#kontakt" data-keep="index.html" data-hash="#kontakt">formulario de contacto</a></p>
+
+  <h2>Lo más importante</h2>
+  <p>Este sitio web no utiliza cookies, no emplea herramientas de análisis ni de seguimiento y no carga contenido de otros proveedores. Las tipografías también están alojadas en este servidor. Solo cuando envía el formulario de contacto, sus datos se transmiten a un servicio de reenvío (véase más abajo).</p>
+
+  <h2>Alojamiento</h2>
+  <p>El sitio web se ofrece a través de GitHub Pages, un servicio de GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, EE. UU. Cuando visita el sitio, GitHub trata los datos técnicamente necesarios para servirlo y garantizar su seguridad. Entre ellos:</p>
+  <ul>
+    <li>su dirección IP</li>
+    <li>fecha y hora del acceso</li>
+    <li>la página solicitada</li>
+    <li>navegador y sistema operativo</li>
+    <li>la página desde la que llegó</li>
+  </ul>
+  <p>La base jurídica es el art. 6, apdo. 1, letra f) del RGPD. Mi interés legítimo es ofrecer el sitio web de forma segura y fiable. En este contexto, los datos pueden transferirse a EE. UU. Según GitHub, estas transferencias se basan en el Marco de Privacidad de Datos UE-EE. UU. Más información en la <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">declaración de privacidad de GitHub</a>.</p>
+
+  <h2>Formulario de contacto</h2>
+  <p>Para el formulario de contacto utilizo el servicio Web3Forms, gestionado por Web3Creative, con sede en la India. Cuando envía el formulario, su nombre, su dirección de correo electrónico y su mensaje se transmiten a Web3Forms y me llegan por correo electrónico. Web3Forms trata además su dirección IP, información sobre su navegador, la hora del envío y la página desde la que envió el formulario, para entregar el mensaje y evitar el spam.</p>
+  <p>Para combatir el spam, su dirección IP y su dirección de correo electrónico pueden transmitirse a los servicios CleanTalk y Akismet (Automattic). Web3Forms utiliza además servidores de Amazon Web Services, Cloudflare y Hetzner, también fuera de la UE. Web3Forms actúa para mí como encargado del tratamiento sobre la base de su acuerdo de tratamiento de datos. Web3Forms basa las transferencias a países fuera de la UE, como la India o EE. UU., en las cláusulas contractuales tipo de la Comisión Europea (art. 46 del RGPD).</p>
+  <p>Web3Forms conserva los mensajes durante siete días y después los elimina automáticamente. La eliminación puede tardar algunos días en completarse. Más información en la <a href="https://web3forms.com/privacy" target="_blank" rel="noopener">política de privacidad de Web3Forms</a>.</p>
+  <p>Solo utilizo sus datos para responder a su consulta. Si se trata de unas prácticas o de un puesto de trabajo, la base jurídica es el art. 6, apdo. 1, letra b) del RGPD; en otro caso, el art. 6, apdo. 1, letra f) del RGPD.</p>
+
+  <h2>Contacto por correo electrónico</h2>
+  <p>Si me escribe un correo electrónico, trato sus datos para responder a su consulta. Si se trata de unas prácticas o de un puesto de trabajo, la base jurídica es el art. 6, apdo. 1, letra b) del RGPD; en otro caso, el art. 6, apdo. 1, letra f) del RGPD. Elimino su mensaje en cuanto deja de ser necesario y no existen obligaciones legales de conservación.</p>
+
+  <h2>Sus derechos</h2>
+  <p>Usted tiene derecho a:</p>
+  <ul>
+    <li>acceso a sus datos almacenados (art. 15 del RGPD)</li>
+    <li>rectificación (art. 16 del RGPD) y supresión (art. 17 del RGPD)</li>
+    <li>limitación del tratamiento (art. 18 del RGPD)</li>
+    <li>portabilidad de los datos (art. 20 del RGPD)</li>
+    <li>oposición al tratamiento (art. 21 del RGPD)</li>
+  </ul>
+  <p>Para ello, utilice simplemente el <a href="index.html?lang=es#kontakt" data-keep="index.html" data-hash="#kontakt">formulario de contacto</a>. Además, puede presentar una reclamación ante una autoridad de control de protección de datos (art. 77 del RGPD), por ejemplo ante el Comisionado de Hesse para la Protección de Datos y la Libertad de Información (Hessischer Beauftragter für Datenschutz und Informationsfreiheit).</p>
+
+  <p class="small">Última actualización: diciembre de 2026</p>
+</article>
 </main>
 
 <footer class="foot">
   <span>© 2026 Hattie Seraphim Schwarz</span>
-  <nav aria-label="Rechtliches"><a href="impressum.html">Impressum</a><a href="datenschutz.html" aria-current="page">Datenschutz</a></nav>
+  <nav aria-label="Legal"><a href="impressum.html" data-keep="impressum.html"><span data-l="de">Impressum</span><span data-l="en" hidden>Legal notice</span><span data-l="nl" hidden>Colofon</span><span data-l="it" hidden>Note legali</span><span data-l="fr" hidden>Mentions légales</span><span data-l="es" hidden>Aviso legal</span></a><a href="datenschutz.html" data-keep="datenschutz.html" aria-current="page"><span data-l="de">Datenschutz</span><span data-l="en" hidden>Privacy policy</span><span data-l="nl" hidden>Privacy</span><span data-l="it" hidden>Privacy</span><span data-l="fr" hidden>Confidentialité</span><span data-l="es" hidden>Privacidad</span></a></nav>
 </footer>
+
+<script>
+{
+  const L = ['de', 'en', 'nl', 'it', 'fr', 'es'];
+  let l = null;
+  try { l = new URLSearchParams(location.search).get('lang'); } catch (e) {}
+  if (!L.includes(l)) { try { l = localStorage.getItem('lang'); } catch (e) {} }
+  if (!L.includes(l)) l = (navigator.languages || [navigator.language || 'de']).map(x => String(x).slice(0, 2).toLowerCase()).find(x => L.includes(x)) || 'de';
+  const set = x => {
+    document.documentElement.lang = x;
+    document.querySelectorAll('[data-l]').forEach(e => { e.hidden = e.dataset.l !== x; });
+    document.querySelectorAll('[data-sl]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.sl === x)));
+    document.querySelectorAll('a[data-keep]').forEach(a => { a.href = a.dataset.keep + '?lang=' + x + (a.dataset.hash || ''); });
+    const h = document.querySelector('article[data-l="' + x + '"] h1');
+    if (h) document.title = h.textContent.replace(/\u00ad/g, '') + ' – Hattie Seraphim Schwarz';
+  };
+  set(l);
+  document.querySelectorAll('[data-sl]').forEach(b => b.addEventListener('click', () => {
+    set(b.dataset.sl);
+    try { localStorage.setItem('lang', b.dataset.sl); } catch (e) {}
+    try { history.replaceState(null, '', '?lang=' + b.dataset.sl); } catch (e) {}
+  }));
+}
+</script>
 </body>
 </html>

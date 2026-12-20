@@ -196,6 +196,7 @@ function applyUI() {
   $$('[data-th]').forEach(e => { e.innerHTML = emh(u(e.dataset.th)); });
   $$('[data-ta]').forEach(e => e.dataset.ta.split(';').forEach(p => { const [at, k] = p.split(':'); e.setAttribute(at, u(k)); }));
   $('#f-note').innerHTML = esc(u('f_note')).replace(/\{(.+?)\}/, '<a href="datenschutz.html">$1</a>');
+  $$('a[href^="impressum.html"],a[href^="datenschutz.html"]').forEach(a => { a.setAttribute('href', a.getAttribute('href').split('?')[0] + '?lang=' + lang); });
   $('#lang-cur').textContent = lang.toUpperCase();
   $$('#lang-list [data-lang]').forEach(b => b.setAttribute('aria-current', String(b.dataset.lang === lang)));
   burger.textContent = root.classList.contains('open') ? u('close') : u('menu');

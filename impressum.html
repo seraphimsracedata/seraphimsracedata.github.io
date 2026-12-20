@@ -11,27 +11,118 @@
 </head>
 <body>
 <header class="top">
-  <a class="logo" href="index.html" aria-label="Zur Startseite"><b>HS</b><span>Hattie Schwarz</span></a>
-  <a class="back" href="index.html">← Zur Startseite</a>
+  <a class="logo" href="index.html" data-keep="index.html" aria-label="Hattie Schwarz"><b>HS</b><span>Hattie Schwarz</span></a>
+  <div class="langs" role="group" aria-label="Sprache · Language"><button type="button" data-sl="de" lang="de" title="Deutsch" aria-pressed="true">DE</button><button type="button" data-sl="en" lang="en" title="English" aria-pressed="false">EN</button><button type="button" data-sl="nl" lang="nl" title="Nederlands" aria-pressed="false">NL</button><button type="button" data-sl="it" lang="it" title="Italiano" aria-pressed="false">IT</button><button type="button" data-sl="fr" lang="fr" title="Français" aria-pressed="false">FR</button><button type="button" data-sl="es" lang="es" title="Español" aria-pressed="false">ES</button></div>
+  <a class="back" href="index.html" data-keep="index.html"><span data-l="de">← Zur Startseite</span><span data-l="en" hidden>← Back to home</span><span data-l="nl" hidden>← Naar de startpagina</span><span data-l="it" hidden>← Torna alla home</span><span data-l="fr" hidden>← Retour à l'accueil</span><span data-l="es" hidden>← Volver al inicio</span></a>
 </header>
 
 <main class="doc">
+<article data-l="de" lang="de">
   <h1>Impressum</h1>
 
   <h2>Kontakt</h2>
-  <p>Hattie Seraphim Schwarz<br>
-  Kontakt über das <a href="index.html#kontakt">Kontaktformular</a></p>
+  <p>Hattie Seraphim Schwarz<br>Kontakt über das <a href="index.html?lang=de#kontakt" data-keep="index.html" data-hash="#kontakt">Kontaktformular</a></p>
 
   <h2>Über diese Website</h2>
   <p>Dies ist eine private, nicht kommerzielle Website. Ich stelle hier mich und meine Ausbildungsprojekte vor, zum Beispiel für Bewerbungen. Waren oder Dienstleistungen biete ich hier nicht an.</p>
 
   <h2>Schriftarten</h2>
   <p>Diese Website nutzt die Schriftarten Archivo und Instrument Serif (beide SIL Open Font License 1.1). Beide liegen auf diesem Server und werden nicht von Dritten geladen.</p>
+</article>
+<article data-l="en" lang="en" hidden>
+  <h1>Legal notice</h1>
+  <p class="binding">This is a translation for your convenience. Only the German version is legally binding.</p>
+
+  <h2>Contact</h2>
+  <p>Hattie Seraphim Schwarz<br>Contact via the <a href="index.html?lang=en#kontakt" data-keep="index.html" data-hash="#kontakt">contact form</a></p>
+
+  <h2>About this website</h2>
+  <p>This is a private, non-commercial website. I use it to present myself and my training projects, for example for job applications. I do not offer any goods or services here.</p>
+
+  <h2>Fonts</h2>
+  <p>This website uses the fonts Archivo and Instrument Serif (both SIL Open Font License 1.1). Both are hosted on this server and are not loaded from third parties.</p>
+</article>
+<article data-l="nl" lang="nl" hidden>
+  <h1>Colofon</h1>
+  <p class="binding">Dit is een vertaling voor uw gemak. Alleen de Duitse versie is juridisch bindend.</p>
+
+  <h2>Contact</h2>
+  <p>Hattie Seraphim Schwarz<br>Contact via het <a href="index.html?lang=nl#kontakt" data-keep="index.html" data-hash="#kontakt">contactformulier</a></p>
+
+  <h2>Over deze website</h2>
+  <p>Dit is een privé, niet-commerciële website. Ik stel mezelf en mijn opleidingsprojecten hier voor, bijvoorbeeld voor sollicitaties. Ik bied hier geen goederen of diensten aan.</p>
+
+  <h2>Lettertypen</h2>
+  <p>Deze website gebruikt de lettertypen Archivo en Instrument Serif (beide SIL Open Font License 1.1). Beide staan op deze server en worden niet van derden geladen.</p>
+</article>
+<article data-l="it" lang="it" hidden>
+  <h1>Note legali</h1>
+  <p class="binding">Questa è una traduzione per Sua comodità. È giuridicamente vincolante solo la versione tedesca.</p>
+
+  <h2>Contatti</h2>
+  <p>Hattie Seraphim Schwarz<br>Contatto tramite il <a href="index.html?lang=it#kontakt" data-keep="index.html" data-hash="#kontakt">modulo di contatto</a></p>
+
+  <h2>Su questo sito</h2>
+  <p>Questo è un sito web privato e non commerciale. Qui presento me stessa e i miei progetti di formazione, ad esempio per le candidature. Non offro beni o servizi.</p>
+
+  <h2>Caratteri</h2>
+  <p>Questo sito utilizza i caratteri Archivo e Instrument Serif (entrambi con licenza SIL Open Font License 1.1). Entrambi sono ospitati su questo server e non vengono caricati da terzi.</p>
+</article>
+<article data-l="fr" lang="fr" hidden>
+  <h1>Mentions légales</h1>
+  <p class="binding">Ceci est une traduction fournie à titre indicatif. Seule la version allemande fait foi.</p>
+
+  <h2>Contact</h2>
+  <p>Hattie Seraphim Schwarz<br>Contact via le <a href="index.html?lang=fr#kontakt" data-keep="index.html" data-hash="#kontakt">formulaire de contact</a></p>
+
+  <h2>À propos de ce site</h2>
+  <p>Ceci est un site web privé et non commercial. J'y présente mon profil et mes projets de formation, par exemple pour mes candidatures. Je n'y propose aucun bien ni service.</p>
+
+  <h2>Polices</h2>
+  <p>Ce site utilise les polices Archivo et Instrument Serif (toutes deux sous licence SIL Open Font License 1.1). Elles sont hébergées sur ce serveur et ne sont pas chargées depuis des tiers.</p>
+</article>
+<article data-l="es" lang="es" hidden>
+  <h1>Aviso legal</h1>
+  <p class="binding">Esta es una traducción para su comodidad. Solo la versión alemana es jurídicamente vinculante.</p>
+
+  <h2>Contacto</h2>
+  <p>Hattie Seraphim Schwarz<br>Contacto a través del <a href="index.html?lang=es#kontakt" data-keep="index.html" data-hash="#kontakt">formulario de contacto</a></p>
+
+  <h2>Sobre este sitio web</h2>
+  <p>Este es un sitio web privado y no comercial. En él me presento a mí misma y mis proyectos de formación, por ejemplo para candidaturas. Aquí no ofrezco bienes ni servicios.</p>
+
+  <h2>Tipografías</h2>
+  <p>Este sitio web utiliza las tipografías Archivo e Instrument Serif (ambas con licencia SIL Open Font License 1.1). Ambas están alojadas en este servidor y no se cargan desde terceros.</p>
+</article>
 </main>
 
 <footer class="foot">
   <span>© 2026 Hattie Seraphim Schwarz</span>
-  <nav aria-label="Rechtliches"><a href="impressum.html" aria-current="page">Impressum</a><a href="datenschutz.html">Datenschutz</a></nav>
+  <nav aria-label="Legal"><a href="impressum.html" data-keep="impressum.html" aria-current="page"><span data-l="de">Impressum</span><span data-l="en" hidden>Legal notice</span><span data-l="nl" hidden>Colofon</span><span data-l="it" hidden>Note legali</span><span data-l="fr" hidden>Mentions légales</span><span data-l="es" hidden>Aviso legal</span></a><a href="datenschutz.html" data-keep="datenschutz.html"><span data-l="de">Datenschutz</span><span data-l="en" hidden>Privacy policy</span><span data-l="nl" hidden>Privacy</span><span data-l="it" hidden>Privacy</span><span data-l="fr" hidden>Confidentialité</span><span data-l="es" hidden>Privacidad</span></a></nav>
 </footer>
+
+<script>
+{
+  const L = ['de', 'en', 'nl', 'it', 'fr', 'es'];
+  let l = null;
+  try { l = new URLSearchParams(location.search).get('lang'); } catch (e) {}
+  if (!L.includes(l)) { try { l = localStorage.getItem('lang'); } catch (e) {} }
+  if (!L.includes(l)) l = (navigator.languages || [navigator.language || 'de']).map(x => String(x).slice(0, 2).toLowerCase()).find(x => L.includes(x)) || 'de';
+  const set = x => {
+    document.documentElement.lang = x;
+    document.querySelectorAll('[data-l]').forEach(e => { e.hidden = e.dataset.l !== x; });
+    document.querySelectorAll('[data-sl]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.sl === x)));
+    document.querySelectorAll('a[data-keep]').forEach(a => { a.href = a.dataset.keep + '?lang=' + x + (a.dataset.hash || ''); });
+    const h = document.querySelector('article[data-l="' + x + '"] h1');
+    if (h) document.title = h.textContent.replace(/\u00ad/g, '') + ' – Hattie Seraphim Schwarz';
+  };
+  set(l);
+  document.querySelectorAll('[data-sl]').forEach(b => b.addEventListener('click', () => {
+    set(b.dataset.sl);
+    try { localStorage.setItem('lang', b.dataset.sl); } catch (e) {}
+    try { history.replaceState(null, '', '?lang=' + b.dataset.sl); } catch (e) {}
+  }));
+}
+</script>
 </body>
 </html>
